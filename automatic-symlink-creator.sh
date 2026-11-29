@@ -10,6 +10,7 @@ dirs=(
     waybar
     yazi
     zsh
+    dunst
 )
 
 for dir in "${dirs[@]}"; do

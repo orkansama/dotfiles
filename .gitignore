@@ -42,3 +42,6 @@ tmux/plugins/*
 
 #Unignore .gitconfig config
 !.gitconfig
+
+#Unignore dunst config
+!dunst/*
