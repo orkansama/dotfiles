@@ -1,0 +1,51 @@
+[shell]
+font_family = "JetBrainsMonoNL Nerd Font"
+
+[theme]
+builtin = "Catppuccin"
+mode = "dark"
+source = "builtin"
+
+[wallpaper]
+enabled=true
+directory = "~/.config/noctalia/wallpapers/"
+per_monitor_directories = false
+
+[wallpaper.automation]
+enabled = true
+interval_seconds = 1800
+order = "random"
+recursive = false
+pause_on_fullscreen = false
+
+[bar.Default]
+enabled = false
+start = [ "launcher", "workspaces" ]
+
+[bar.custom]
+background_opacity = 0.6599999852478504
+center = [ "clock", "notifications" ]
+compositor_blur = false
+enabled = true
+end = [ "group:g1", "network", "session" ]
+font_family = "JetBrainsMono Nerd Font Mono"
+font_weight = 600
+margin_ends = "13%"
+padding = 20
+scale = 1.1000000089406967
+start = [ "workspaces" ]
+thickness = 35
+
+    [[bar.custom.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 0.0
+    enabled = true
+    fill = "on_tertiary"
+    id = "g1"
+    members = [ "media", "tray", "audio_visualizer", "volume" ]
+    opacity = 1.0
+    padding = 22.0
+
+[widget.network]
+show_label = true
