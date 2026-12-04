@@ -7,7 +7,7 @@ dirs=(
     lazygit
     rofi
     tmux
-    waybar
+    noctalia
     yazi
     zsh
     dunst

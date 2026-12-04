@@ -2,7 +2,7 @@
 -- Or execute your favorite apps at launch like this:
 --
 hl.on("hyprland.start", function()
-	hl.exec_cmd("waybar")
+	hl.exec_cmd("noctalia")
 	hl.exec_cmd("hyprpaper")
 	hl.exec_cmd("bash ~/.config/hypr/scripts/wallpaper_startup.sh")
 	hl.exec_cmd("wl-paste --watch cliphist store")
