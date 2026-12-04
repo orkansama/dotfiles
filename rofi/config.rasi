@@ -11,4 +11,4 @@ configuration {
   }
 }
 
-@theme "/usr/share/rofi/themes/transparent.rasi"
+@theme "./themes/rounded-blue-dark.rasi"
