@@ -1,7 +1,7 @@
 local mainMod = "SUPER"
 
 local terminal = "kitty"
-local fileManager = "dolphin"
+local fileManager = "kitty yazi"
 local browser = "firefox"
 local applicationSwitcher = "rofi -show drun"
 
