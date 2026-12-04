@@ -45,7 +45,7 @@ thickness = 35
     id = "g1"
     members = [ "media", "tray", "audio_visualizer", "volume" ]
     opacity = 1.0
-    padding = 22.0
+    padding = 10
 
 [widget.network]
 show_label = true
