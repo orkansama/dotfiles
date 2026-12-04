@@ -7,10 +7,9 @@ dirs=(
     lazygit
     rofi
     tmux
-    waybar
+    noctalia
     yazi
     zsh
-    dunst
 )
 
 for dir in "${dirs[@]}"; do

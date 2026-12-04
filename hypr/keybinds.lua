@@ -1,7 +1,7 @@
 local mainMod = "SUPER"
 
 local terminal = "kitty"
-local fileManager = "dolphin"
+local fileManager = "kitty yazi"
 local browser = "firefox"
 local applicationSwitcher = "rofi -show drun"
 
@@ -17,14 +17,14 @@ local clipboardHistory = "rofi -modi "
 	.. kamojiMode
 	.. " -show clipboard -show-icons"
 
-local screenshotRegion = "hyprshot -m region -o ~/Pictures/Screenshots"
-
 hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(applicationSwitcher))
 hl.bind(mainMod .. " + v", hl.dsp.exec_cmd(clipboardHistory))
-hl.bind(mainMod .. " + SHIFT + s", hl.dsp.exec_cmd(screenshotRegion))
+hl.bind(mainMod .. " + SHIFT + s", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
+hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"))
+
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen("maximized"))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 
