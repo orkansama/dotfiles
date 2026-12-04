@@ -10,7 +10,6 @@ dirs=(
     noctalia
     yazi
     zsh
-    dunst
 )
 
 for dir in "${dirs[@]}"; do
