@@ -23,7 +23,7 @@ enabled = false
 start = [ "launcher", "workspaces" ]
 
 [bar.custom]
-background_opacity = 0.6599999852478504
+background_opacity = 0.0
 center = [ "clock", "notifications" ]
 compositor_blur = false
 enabled = true
@@ -32,9 +32,9 @@ font_family = "JetBrainsMono Nerd Font Mono"
 font_weight = 600
 margin_ends = "13%"
 padding = 20
-scale = 1.1000000089406967
+scale = 1.25
 start = [ "workspaces" ]
-thickness = 35
+thickness = 40
 
     [[bar.custom.capsule_group]]
     accordion = false
