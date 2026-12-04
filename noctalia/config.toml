@@ -49,3 +49,7 @@ thickness = 35
 
 [widget.network]
 show_label = true
+
+[widget.media]
+hide_artist = false
+max_length = 9999
