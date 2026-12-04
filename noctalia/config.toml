@@ -27,7 +27,7 @@ background_opacity = 0.6599999852478504
 center = [ "clock", "notifications" ]
 compositor_blur = false
 enabled = true
-end = [ "group:g1", "network", "session" ]
+end = [ "group:g1", "network" ]
 font_family = "JetBrainsMono Nerd Font Mono"
 font_weight = 600
 margin_ends = "13%"
@@ -53,3 +53,17 @@ show_label = true
 [widget.media]
 hide_artist = false
 max_length = 9999
+
+[shell.panel]
+control_center_placement = "floating"
+control_center_position = "center"
+
+[control_center]
+hidden_tabs = [ "power", "network", "bluetooth" ]
+shortcuts = []
+sidebar = "full"
+sidebar_section = "full"
+width = 800
+
+[location]
+auto_locate = true
