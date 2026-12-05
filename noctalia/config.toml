@@ -52,7 +52,7 @@ show_label = true
 
 [widget.media]
 hide_artist = false
-max_length = 9999
+max_length = 750
 
 [shell.panel]
 control_center_placement = "floating"
