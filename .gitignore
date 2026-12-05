@@ -44,4 +44,4 @@ tmux/plugins/*
 !.gitconfig
 
 #Unignore dunst config
-!noctalia/*
+!noctalia/**
