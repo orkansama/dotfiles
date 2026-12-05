@@ -23,9 +23,10 @@ enabled = false
 start = [ "launcher", "workspaces" ]
 
 [bar.custom]
-background_opacity = 0.5
+radius = 80
+background_opacity = 0
 center = [ "clock", "notifications" ]
-compositor_blur = true
+compositor_blur = false
 enabled = true
 end = [ "group:g1", "volume", "network" ]
 font_family = "JetBrainsMono Nerd Font Mono"
@@ -95,7 +96,7 @@ max_length = 750
 color = "secondary"
 
 [widget.volume]
-color = "primary"
+color = "error"
 
 [lockscreen_widgets]
 enabled = true
