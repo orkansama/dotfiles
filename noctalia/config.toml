@@ -25,7 +25,7 @@ start = [ "launcher", "workspaces" ]
 [bar.custom]
 radius = 80
 background_opacity = 0
-center = [ "clock", "notifications" ]
+center = [ "group:g2"]
 compositor_blur = false
 enabled = true
 end = [ "group:g1", "volume", "network" ]
@@ -47,6 +47,17 @@ thickness = 40
     members = [ "media", "tray", "audio_visualizer" ]
     opacity = 1.0
     padding = 10
+
+    [[bar.custom.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 1.0
+    enabled = true
+    fill = "on_primary"
+    id = "g2"
+    members = [ "clock", "notifications" ]
+    opacity = 0.699999988079071
+    padding = 9.0
 
 [shell.panel]
 control_center_placement = "floating"
@@ -115,3 +126,7 @@ widget_order = [ "clock" ]
     cy = 1040.0
     rotation = 0.0
     type = "clock"
+
+[widget.notifications]
+hide_when_no_unread = true
+
