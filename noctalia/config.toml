@@ -96,3 +96,21 @@ color = "secondary"
 
 [widget.volume]
 color = "primary"
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "clock" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget.clock]
+    box_height = 96.0
+    box_width = 336.0
+    cx = 1720.0
+    cy = 1040.0
+    rotation = 0.0
+    type = "clock"
