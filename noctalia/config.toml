@@ -47,13 +47,6 @@ thickness = 40
     opacity = 1.0
     padding = 10
 
-[widget.network]
-show_label = true
-
-[widget.media]
-hide_artist = false
-max_length = 750
-
 [shell.panel]
 control_center_placement = "floating"
 control_center_position = "center"
@@ -88,3 +81,18 @@ countdown_seconds = 3.0
 enabled = true
 shortcut = "3"
 variant = "destructive"
+
+[widget.network]
+show_label = true
+color = "tertiary"
+
+[widget.media]
+color = "primary"
+hide_artist = false
+max_length = 750
+
+[widget.clock]
+color = "secondary"
+
+[widget.volume]
+color = "primary"
