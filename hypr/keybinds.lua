@@ -51,11 +51,6 @@ hl.bind("ALT + TAB", function()
 	hl.dispatch(hl.dsp.window.fullscreen("maximized"))
 end)
 
-hl.bind(
-	mainMod .. " + M",
-	hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'")
-)
-
 for i = 1, 10 do
 	local key = i % 10
 	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
