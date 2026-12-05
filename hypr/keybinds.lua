@@ -24,6 +24,7 @@ hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(applicationSwitcher))
 hl.bind(mainMod .. " + v", hl.dsp.exec_cmd(clipboardHistory))
 hl.bind(mainMod .. " + SHIFT + s", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"))
+hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
 
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen("maximized"))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
