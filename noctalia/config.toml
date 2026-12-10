@@ -103,7 +103,7 @@ color = "tertiary"
 [widget.media]
 color = "primary"
 hide_artist = false
-max_length = 750
+max_length = 300
 
 [widget.clock]
 color = "secondary"
