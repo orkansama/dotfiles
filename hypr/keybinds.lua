@@ -26,7 +26,7 @@ hl.bind(mainMod .. " + SHIFT + s", hl.dsp.exec_cmd("noctalia msg screenshot-regi
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"))
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
 
-hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen("maximized"))
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 
 hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
@@ -43,12 +43,12 @@ hl.bind(mainMod .. " + SHIFT + P", hl.dsp.layout("togglesplit"))
 
 hl.bind("ALT + SHIFT + TAB", function()
 	hl.dispatch(hl.dsp.window.cycle_next())
-	hl.dispatch(hl.dsp.window.fullscreen("maximized"))
+	hl.dispatch(hl.dsp.window.fullscreen({ mode = "maximized" }))
 end)
 
 hl.bind("ALT + TAB", function()
 	hl.dispatch(hl.dsp.window.cycle_next({ next = false }))
-	hl.dispatch(hl.dsp.window.fullscreen("maximized"))
+	hl.dispatch(hl.dsp.window.fullscreen({ mode = "maximized" }))
 end)
 
 for i = 1, 10 do
