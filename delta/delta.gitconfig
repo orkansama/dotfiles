@@ -1,2 +1,3 @@
 [delta]
     line-numbers = true
+    hunk-header-style = omit
