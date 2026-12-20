@@ -1,9 +1,11 @@
+local constants = require("constants")
+
 hl.config({
 	general = {
-		gaps_in = 2,
+		gaps_in = 1,
 		gaps_out = 20,
 
-		border_size = 1,
+		border_size = constants.border_size,
 
 		col = {
 			active_border = { colors = { "#cba6f7", "#74c7ec" }, angle = 45 },
@@ -39,7 +41,7 @@ hl.config({
 		inactive_opacity = 1.0,
 
 		shadow = {
-			enabled = true,
+			enabled = false,
 			range = 4,
 			render_power = 3,
 			color = 0xee1a1a1a,
