@@ -9,7 +9,6 @@ local function syncBar()
         hl.config({
             general = {
                 border_size = 0,
-                gaps_out = 5,
             }
         })
 	else
@@ -17,7 +16,6 @@ local function syncBar()
         hl.config({
             general = {
                 border_size = constants.border_size,
-                gaps_out = constants.gaps_out,
             }
         })
 	end
