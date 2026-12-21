@@ -4,7 +4,7 @@ local cattpuccin_mocha = require("colors.catppuccin_mocha")
 hl.config({
 	general = {
         layout = "master",
-		gaps_in = 1,
+		gaps_in = 0,
 		gaps_out = constants.gaps_out,
 		border_size = constants.border_size,
 		col = {
