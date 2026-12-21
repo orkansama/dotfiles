@@ -1,4 +1,4 @@
-local mainMod = "SUPER"
+local constants = require("constants")
 
 local terminal = "kitty"
 local fileManager = "kitty yazi"
@@ -17,28 +17,28 @@ local clipboardHistory = "rofi -modi "
 	.. kamojiMode
 	.. " -show clipboard -show-icons"
 
-hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(terminal))
-hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. " + Space", hl.dsp.exec_cmd(applicationSwitcher))
-hl.bind(mainMod .. " + v", hl.dsp.exec_cmd(clipboardHistory))
-hl.bind(mainMod .. " + SHIFT + s", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
-hl.bind(mainMod .. " + N", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"))
-hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
+hl.bind(constants.main_mod .. " + Return", hl.dsp.exec_cmd(terminal))
+hl.bind(constants.main_mod .. " + E", hl.dsp.exec_cmd(fileManager))
+hl.bind(constants.main_mod .. " + B", hl.dsp.exec_cmd(browser))
+hl.bind(constants.main_mod .. " + Space", hl.dsp.exec_cmd(applicationSwitcher))
+hl.bind(constants.main_mod .. " + v", hl.dsp.exec_cmd(clipboardHistory))
+hl.bind(constants.main_mod .. " + SHIFT + s", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
+hl.bind(constants.main_mod .. " + N", hl.dsp.exec_cmd("noctalia msg panel-toggle control-center"))
+hl.bind(constants.main_mod .. " + P", hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
 
-hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
-hl.bind(mainMod .. " + M", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
-hl.bind(mainMod .. " + Q", hl.dsp.window.close())
+hl.bind(constants.main_mod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized" }))
+hl.bind(constants.main_mod .. " + M", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
+hl.bind(constants.main_mod .. " + Q", hl.dsp.window.close())
 
-hl.bind(mainMod .. " + h", hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + l", hl.dsp.focus({ direction = "right" }))
-hl.bind(mainMod .. " + k", hl.dsp.focus({ direction = "up" }))
-hl.bind(mainMod .. " + j", hl.dsp.focus({ direction = "down" }))
+hl.bind(constants.main_mod .. " + h", hl.dsp.focus({ direction = "left" }))
+hl.bind(constants.main_mod .. " + l", hl.dsp.focus({ direction = "right" }))
+hl.bind(constants.main_mod .. " + k", hl.dsp.focus({ direction = "up" }))
+hl.bind(constants.main_mod .. " + j", hl.dsp.focus({ direction = "down" }))
 
-hl.bind(mainMod .. " + SHIFT + h", hl.dsp.window.swap({ direction = "left" }))
-hl.bind(mainMod .. " + SHIFT + l", hl.dsp.window.swap({ direction = "right" }))
-hl.bind(mainMod .. " + SHIFT + k", hl.dsp.window.swap({ direction = "up" }))
-hl.bind(mainMod .. " + SHIFT + j", hl.dsp.window.swap({ direction = "down" }))
+hl.bind(constants.main_mod .. " + SHIFT + h", hl.dsp.window.swap({ direction = "left" }))
+hl.bind(constants.main_mod .. " + SHIFT + l", hl.dsp.window.swap({ direction = "right" }))
+hl.bind(constants.main_mod .. " + SHIFT + k", hl.dsp.window.swap({ direction = "up" }))
+hl.bind(constants.main_mod .. " + SHIFT + j", hl.dsp.window.swap({ direction = "down" }))
 
 hl.bind("ALT + SHIFT + TAB", function()
 	hl.dispatch(hl.dsp.window.cycle_next())
@@ -52,15 +52,15 @@ end)
 
 for i = 1, 10 do
 	local key = i % 10
-	hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
-	hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+	hl.bind(constants.main_mod .. " + " .. key, hl.dsp.focus({ workspace = i }))
+	hl.bind(constants.main_mod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
 -- -- Example special workspace (scratchpad)
--- hl.bind(mainMod .. " + S", hl.dsp.workspace.toggle_special("magic"))
--- hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
+-- hl.bind(constants.main_mod .. " + S", hl.dsp.workspace.toggle_special("magic"))
+-- hl.bind(constants.main_mod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
-hl.bind(mainMod .. " + CTRL + l", function()
+hl.bind(constants.main_mod .. " + CTRL + l", function()
 	local active_ws = hl.get_active_workspace()
 	local last_ws = 3
 
@@ -69,7 +69,7 @@ hl.bind(mainMod .. " + CTRL + l", function()
 	end
 end)
 
-hl.bind(mainMod .. " + CTRL + h", function()
+hl.bind(constants.main_mod .. " + CTRL + h", function()
 	local active_ws = hl.get_active_workspace()
 	local last_ws = 1
 
@@ -78,6 +78,6 @@ hl.bind(mainMod .. " + CTRL + h", function()
 	end
 end)
 
--- Move/resize windows with mainMod + LMB/RMB and dragging
-hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
-hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
+-- Move/resize windows with constants.main_mod + LMB/RMB and dragging
+hl.bind(constants.main_mod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
+hl.bind(constants.main_mod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
