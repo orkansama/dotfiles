@@ -3,15 +3,13 @@ local cattpuccin_mocha = require("colors.catppuccin_mocha")
 
 hl.config({
 	general = {
+        layout = "master",
 		gaps_in = 1,
 		gaps_out = constants.gaps_out,
-
 		border_size = constants.border_size,
-
 		col = {
 			active_border = { colors = { cattpuccin_mocha.blue }, angle = 10 },
 		},
-
 		resize_on_border = true,
 	},
 
