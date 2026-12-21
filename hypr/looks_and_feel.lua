@@ -3,7 +3,7 @@ local constants = require("constants")
 hl.config({
 	general = {
 		gaps_in = 1,
-		gaps_out = 20,
+		gaps_out = constants.gaps_out,
 
 		border_size = constants.border_size,
 
