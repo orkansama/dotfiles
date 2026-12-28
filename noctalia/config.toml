@@ -16,11 +16,8 @@ show_session_button = false
 show_navigation_labels = false
 
 [theme]
-builtin = "Catppuccin"
-community_palette = "Catppuccin Mocha Mauve-Lavender"
-mode = "dark"
-source = "community"
-wallpaper_scheme = "m3-tonal-spot"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
 
 [wallpaper]
 enabled=true
