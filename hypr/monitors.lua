@@ -1,5 +1,3 @@
-local constants = require("constants")
-
 local xiaomi = {
 	output = "DP-1",
 	mode = "3440x1440@144.0",
