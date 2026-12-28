@@ -2,6 +2,7 @@
 set -e
 
 dirs=(
+    delta
     kitty
     hypr
     lazygit
