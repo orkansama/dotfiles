@@ -10,6 +10,8 @@ enabled = false
 
 [shell.launcher]
 default_view = "all"
+show_settings_button = false
+show_session_button = false
 
 [theme]
 builtin = "Catppuccin"
