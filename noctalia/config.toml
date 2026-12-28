@@ -4,6 +4,7 @@ down = ["ctrl+n"]
 
 [shell]
 font_family = "JetBrainsMonoNL Nerd Font"
+show_close_buttons = false
 
 [shell.animation]
 enabled = false
@@ -12,6 +13,7 @@ enabled = false
 default_view = "all"
 show_settings_button = false
 show_session_button = false
+show_navigation_labels = false
 
 [theme]
 builtin = "Catppuccin"
