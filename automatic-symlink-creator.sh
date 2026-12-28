@@ -5,7 +5,6 @@ dirs=(
     kitty
     hypr
     lazygit
-    rofi
     tmux
     noctalia
     yazi
