@@ -3,19 +3,9 @@ local constants = require("constants")
 local terminal = "kitty"
 local fileManager = "kitty yazi"
 local browser = "firefox"
-local applicationSwitcher = "rofi -show drun"
+local applicationSwitcher = "noctalia msg panel-toggle launcher"
 
-local clipboardMode = "clipboard:~/.config/hypr/scripts/cliphist-rofi-img"
-local emojiMode = "emoji:'rofimoji -a copy --clipboarder wl-copy'"
-local kamojiMode = "emoji:'rofimoji --files kaomoji -a copy --clipboarder wl-copy'"
-
-local clipboardHistory = "rofi -modi "
-	.. clipboardMode
-	.. ","
-	.. emojiMode
-	.. ","
-	.. kamojiMode
-	.. " -show clipboard -show-icons"
+local clipboardHistory = "noctalia msg panel-toggle clipboard"
 
 hl.bind(constants.main_mod .. " + Return", hl.dsp.exec_cmd(terminal))
 hl.bind(constants.main_mod .. " + E", hl.dsp.exec_cmd(fileManager))

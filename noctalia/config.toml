@@ -1,8 +1,15 @@
+[keybinds]
+up = ["ctrl+p"]
+down = ["ctrl+n"]
+
 [shell]
 font_family = "JetBrainsMonoNL Nerd Font"
 
 [shell.animation]
 enabled = false
+
+[shell.launcher]
+default_view = "all"
 
 [theme]
 builtin = "Catppuccin"
