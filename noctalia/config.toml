@@ -78,6 +78,8 @@ thickness = 40
 [shell.panel]
 control_center_placement = "floating"
 control_center_position = "center"
+session_placement = "floating"
+session_position = "center"
 
 [control_center]
 hidden_tabs = [ "power", "network", "bluetooth" ]
