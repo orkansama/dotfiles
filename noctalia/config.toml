@@ -80,6 +80,8 @@ control_center_placement = "floating"
 control_center_position = "center"
 session_placement = "floating"
 session_position = "center"
+wallpaper_placement = "floating"
+wallpaper_position = "center"
 
 [control_center]
 hidden_tabs = [ "power", "network", "bluetooth" ]
